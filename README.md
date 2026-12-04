@@ -1,6 +1,6 @@
 ### Reilly Gomez
 
-I build systems whose results a stranger can re-run and check: bit-exact language-model inference across CPU vendors, a self-hosting compiler that reproduces itself byte for byte, and model evaluations that show where a model is wrong without telling you.
+I build systems whose results a stranger can re-run and check: bit-exact language-model inference across CPU vendors, a self-hosting compiler that reproduces itself byte for byte, and physics solvers held to published measurements.
 
 **Lead work**
 
