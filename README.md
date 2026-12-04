@@ -1,14 +1,20 @@
 ### Reilly Gomez
 
-Systems engineer building autonomous infrastructure on constrained hardware.
+I build systems whose results a stranger can re-run and check: bit-exact language-model inference across CPU vendors, a self-hosting compiler that reproduces itself byte for byte, and model evaluations that show where a model is wrong without telling you.
 
-**Flagship project:**
-- [Rail](https://github.com/zemo-g/rail) — a self-hosting programming language. 1,774 lines of itself replaced a 21K-line Rust compiler. Fixed-point bootstrap, 67 tests, 297K native ARM64 binary. Metal GPU and WASM backends. [v1.1.0 shipped](https://ledatic.org).
+**Lead work**
 
-**Other projects:**
-- [sluice](https://github.com/zemo-g/sluice) — priority-queue LLM router for Apple Silicon. Prevents GPU OOM by serializing inference. Zero dependencies.
-- [nanoversight](https://github.com/zemo-g/nanoversight) — autonomous oversight for any system. One file, one loop, one LLM.
+- [railz](https://github.com/Ledatic-Empire/railz): a language-model archive that opens only on bit-exact inference. Written on an Apple M4, opened to the same SHA-256 on Intel Xeon and AMD EPYC runners by two implementations that share no code. Raise one logit by one unit in the last place and it refuses to open.
+- [Rail](https://github.com/Ledatic-Empire/rail): a self-hosting systems language. No C in the runtime, TLS 1.3 and Ed25519 in pure Rail, 323 of 323 tests, and every CI run rebuilds the compiler from source and compares the bytes.
+- [mpd-attachment](https://github.com/zemo-g/mpd-attachment): a plasma thruster solver held to published measurements. It reproduces the measured cathode-tip pressure within 4.4% without being fitted to it, and the misses are listed next to the hits.
+- [rail-plasma](https://github.com/Ledatic-Empire/rail-plasma): an MHD solver whose every published frame anyone can replay to the same bits from one integer.
+- [ledatic-arm](https://github.com/Ledatic-Empire/ledatic-arm): a robotic arm driven from a web browser, with a simulator, measured safety limits, an e-stop and a signed record of every move.
 
-**What I work with:** ARM64, Metal GPU, WASM, Python, Rust, C, Solana, SQLite, MLX, tree-sitter, macOS/Linux systems.
+**Tools**
 
-**Open to remote work** — [ledatic.org](https://ledatic.org)
+- [sluice](https://github.com/zemo-g/sluice): priority-queue LLM router for Apple Silicon. Serializes local inference so two models cannot crash the GPU.
+- [nanoversight](https://github.com/zemo-g/nanoversight): an LLM monitoring loop in one file with no dependencies.
+
+**Works with:** MLX and Apple Silicon, Python, ARM64 and x86-64 assembly, Metal, WASM, launchd and Linux fleets.
+
+Open to remote work in AI evaluation, applied AI and on-device inference. [ledatic.org](https://ledatic.org)
